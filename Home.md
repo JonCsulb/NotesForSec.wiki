@@ -1,3 +1,71 @@
+Risk Management
+* CIA - Confidentiality, Integrity, Availability
+* Non-Repudiation - User cant deny that they did a certain action
+* OSINT - Open Source Intelligence
+* Threat Actors 
+       External
+                - Script Kiddies (Trivial Knowledge)
+                - Hacktivist (Intent is motivation)
+                - Organized Crime 
+                - Nation State / Advanced Persistent Threat (APT) Motivation is intelligence
+                   - APT - hacks into a system and it stays there
+       Internal 
+               - Employees (Janitors to Office workers)
+               - Competing Companies
+
+
+* Vulnerabilities - Weakness that allows assets to be exploited 
+* Threats - Action that exploits vulnerabilities to harm asset
+* Threat Agent - initiates attack (Hurricanes, hackers, disgruntled employees)
+* Likelihood - Level of certainty something bad will happen
+* Impact - Actual harm caused by a threat
+*  Threats * Vulnerabilities = Risk
+* NIST SP 800-30 - Document used as a starting place for risk management
+
+1) Risk Assessment - Define all assets, Vulnerability assessment, threat assessment
+2) Risk Mitigation - Use of firewall, anti malware
+3) Risk Transference - Cloud services, insurance
+4) Risk Acceptance - Likelihood and impact of risk is less than cost of mitigating the risk (Meteor hitting my 
+                     servers)
+5) Risk Avoidance - Don't hold sensitive data
+
+* Framework - Workflow/methodology on how to deal with risk management
+* Security Control - Action to protect IT infrastructure or remediate problems that exist, set up things to do to protect IT infrastructure
+  - Administrative Controls -Laws, policies, best practices(What do people do, Control action towards IT Security)
+  - Technical Controls - Firewalls, password length, encryption (Controls action IT system toward IT Security)
+  - Physical Controls - Gates, guards, keys 
+* Security Control Functions 
+  - Deterrent - deters the actors from ATTEMPTING threat
+  - Preventative - deters actors from PERFORMING the threat
+  - Detective - RECOGNIZE threat and may or may not do something about it
+  - Corrective - MITIGATE the impact of threat
+  - Compensating - provide alternative fix to any above functions when we cant do them the way we want
+* Interesting  Security Control 
+  - Mandated Vocations - Detects fraud and unauthorized activity
+  - Job rotation - Enable rapid replacement, get rids of jealousy
+  - Multi person control - More than one person is required to perform a task (launching missle, formating drives)
+  - Seperation of duties- single individual should not perform all critical/privilege activities accross the board
+  - Principle of least privilege - Need to know basis
+
+* Defense in Depth/Layered Security (Diversity vs Redundancy)
+  - Redundancy - Repeating same controls at various intervals 
+  - Diversity - Using a variety of controls 
+  - 
+
+* 
+
+
+
+
+
+
+
+
+
+
+
+
+
 * RAT = Remote Acess Trojans
 * Logic Bomb = if something happens bomb is fired
 * Rootkits = a piece of software that grabs adminstrative privileges so it can do things to other stuff on computer
@@ -84,6 +152,13 @@ Disk Encyption
 Static Hosts (IoT)
 * Securing - change default user and password, turn off unnecessary services, monitor and manage updates, 
 * Defense in depth - layers of defense, such as network segmentation
+
+LAN
+* Switches - sorts using MAC addresses (Layer 2)
+* Routers - sorts using IP addresses  (AKA Layer 3 switch)
+* STP -  Used against flooding
+* NAT - Given 1 ip address by ISP routers convert it into multiple address for devices in network
+* 
 
 
 
