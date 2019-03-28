@@ -30,7 +30,7 @@ Risk Management
 5) Risk Avoidance - Don't hold sensitive data
 
 * Framework - Workflow/methodology on how to deal with risk management
-* Security Control - Action to protect IT infrastructure or remediate problems that exist, set up things to do to protect IT infrastructure
+* Security Control - Action to protect IT infrastructure or remediate problems that exist, set up things to do to protect IT infrastructure, comes from Policies and Standards
   - Administrative Controls -Laws, policies, best practices(What do people do, Control action towards IT Security)
   - Technical Controls - Firewalls, password length, encryption (Controls action IT system toward IT Security)
   - Physical Controls - Gates, guards, keys 
@@ -51,8 +51,59 @@ Risk Management
   - Redundancy - Repeating same controls at various intervals 
   - Diversity - Using a variety of controls 
   - 
+Governance
+* Governance - Set of overarching rules how organization and individuals conduct themselves
+* IT Security Governance - Set of rules on how to conduct IT security
+* Sources for IT Security Governance 
+  - Laws and Regulations - HIPA
+  - Standards - Government Standards / Industry Standards 
+  - Best Practices - 
+  - Common Sense
+* Policies - A document that defines how we are going to be doing stuff, Acceptable use policy
+  - Broad in nature
+  - Used as Directive
+  - Used to define roles and responsibilities
+* Organization Standards - Define the acceptable level of performance of policy 
+  - Much more detailed than policies 
+* Procedure - Step by step process on how to do things
+* Guidelines - Optional, How we tend to do things 
 
-* 
+Security Policies
+* Acceptable Use Policy - What a person can and cannot do with company's asset 
+* Data sensitivity and classification policies - How important data are and what to do with them
+* Access Control Policy - How to get access to data or resources, what type of data users have access to, data access and classification restrictions
+* Password Policy - Password recovery, log in, retention, reuse, bad log in
+* Care and Use of equipment - How to maintain, borrow, responsibilities for it, what to do if broken
+* Privacy Policy - Are often for customers, defines how your data or data usage will be shared with other resources
+* Personnel Policy - Background checks, security clearance, job rotations, mandatory vocation
+
+Framework
+* Framework - Process 
+* Types of Framework 
+  - Regulatory
+  - Non-Regulatory 
+  - National Standards
+  - International Standards 
+  - Industry-Specific Frameworks 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
