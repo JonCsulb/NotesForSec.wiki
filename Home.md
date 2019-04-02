@@ -78,13 +78,118 @@ Security Policies
 * Personnel Policy - Background checks, security clearance, job rotations, mandatory vocation
 
 Framework
-* Framework - Process 
+* Framework - Process idea/list of big things that gotta do to provide IT security to infrastructure
 * Types of Framework 
   - Regulatory
   - Non-Regulatory 
   - National Standards
   - International Standards 
   - Industry-Specific Frameworks 
+* Risk Management Framework (6)
+  - 1)Categorize (work flows, processes, inputs, outputs, vendors, assets)
+  - 2) Select Security Controls 
+  - 3) Implement Security Controls
+  - 4) Assess Security Control (Before we put the security controls and make sure everything works the way we want it to)
+  - 5) Authorize Security control (Actually doing the controls)
+  - 6) Monitor (Watch control, is it doing the job we want it to do, is it in the way, make a judgement on the control)
+  
+Quantitative Risk Calculations
+* Asset Value - Cost of asset, cost to replace, cost in revenue
+* Exposure Factor - Percentage of the asset that is lost from one incident (From 0-1)
+* (SLE)SINGLE LOST EXPECTANCY = Asset Value * Exposure Factor 
+* (ARO)Annualized rate of occurrence - Chances of this particular incident taking place (0-1)
+* (ALE) Annualized Lose Expectancy = SLE * ARO 
+* (MTTR) Mean time to repair = Time between failures to repair
+* (MTTF) Mean time to failure = Time it takes for it to fail again
+  - Applied to things you cant fix (lightbulbs)
+* (MTBF) Mean time between failure = Time from one failure to another failure, including the time to repair it
+  - Only applied to things that can be repaired 
+
+Business Impact Analysis 
+* Business Impact Analysis - Study or analysis of impact on organization if there is a disruption
+  - Define mission critical processes(function)
+  - Identify critical systems (the important equipments) 
+  - Single point of failure - if one thing fails, everything doesn't work (must avoid)
+  - Identify Resource requirements - What we need for all these resources 
+  - Identify recovery priority - if everything goes down, what are the steps to make everything goes right 
+* Impact 
+  -Property(Servers, Code, Van)
+  -People(Safety,Life)
+  - Finances(Money, Ability to get Money, Cash Flows)
+  - Reputation 
+* Privacy Impact Assessment - If the privacy that we are in charge of got out, how would it impact us? (Laws, Reputation)
+* Privacy Threshold Assessment -  Where is our private data stored, where is it, what is the data
+* (RTO) Recovery time objective - Minimum time necessary to restore a critical system to operation, Time a critical system can be down without substantial impact 
+* (RPO) Recovery Point Objective - Maximum amount of data that can be lost without substantial impact  
+
+Organizing Data
+* Organizing Data 
+  - Public Data(No restriction and available to anyone) Least concerned about
+  - Confidential Data (Data that one party offers to one party and no one else)
+  - Private Data (Data that is limited to individual whom the information is shared) 
+    - (PII)Personally Identifiable Information 
+  - Proprietary(Like Private but at a corporate level)
+  - (PHI)Private Health Information 
+    - HIPAA
+* Data Roles 
+  - Owner- Person or corporation that is responsible and owns the data
+  - Steward/Custodian - People, group, organization that is responsible for maintain accuracy and  the integrity of the data
+  - Privacy Officer - Ensure data is adhering to privacy policies and procedures
+* Roles 
+  - User - Standard amount of permission to do whatever they need to do for that system
+  - Privileged Users - Increase access to data and some control relative to a user
+  - Executive Users - Set policy on data and incident response actions 
+
+Security Training 
+* Onboarding - Taking someone outside your system and bringing them in (new workers, contract workers)
+  - Require good background check  
+  - Non-Disclosure Agreement
+  - Know standard operation procedures
+  - Specialized issues (Clean desks)
+  - Rules of behavior (Acceptable use policy)
+  - General Security Policies 
+* Offboarding 
+  - Disable accounts (Do not delete)
+  - Return credentials 
+  - Exit interview (know where all the data is, how its sotred etc)
+  - Knowledge Transfer
+* Personnel Management Control
+ - Mandatory vacation (Two weeks at a time, solves dependencies issues, makes fraud harder, prevents collusion)
+ - Job Rotation (Redundancy and Back up)
+ - Separation of duties (requires dual execution)
+* Role Based Data Controls
+ - System Owner - Management level, maintains security of system, define system administrator, works with data owner to ensure data security 
+ - System Administrator - Day-to-day administration of system, implement controls
+ - Data Owner - People in charge of data in that system, define sensitivity of data, defines protection of data, works with system owner to protect data, define access to data 
+ - User - Access the data and use it 
+ - Privileged User - Special access data beyond regular user, works closely with system adminstrator
+ - Executive User - Have read only access to all data 
+
+Third Party Agreements 
+* Business Partner Agreement - Two entities that wants to do business together
+  - Primary entities
+  - Timeframe 
+  - Dissolution if necessary 
+  - Financial 
+  - Auditing methods
+  - Management 
+* (SLA) Service level agreement 
+  - Service to be provided
+  - Minimum downtime/uptime
+  - Response time (contacts)
+  - Start and end date
+* (ISA) Interconnection Security Agreement 
+  - Statements of requirement (Why and who is interconnecting)
+  - System Security Considerations (What information, and where information is going, and what services are involved, what encryption is needed)
+  - Topological drawing 
+  - Signature Authority - Timeframe for interconnection, technical and security reviews for the connection 
+* (MOA/MOU)Memorandum or Understanding/Agreement 
+  - Purpose of interconnection 
+  - Relevant authorities (people who is in charge)
+  - Specify responsibilities
+  - Define terms of the agreement 
+  - Termination or reauthorization 
+
 
 
 
