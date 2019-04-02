@@ -1,4 +1,5 @@
 Cryptography Basics
+* Obfuscation - the action of making something obscure, unclear, or unintelligible.
 * Cryptography - practice of disguising information in a way that looks random 
 * Plaintext - Message we want to encrypt 
 * Cryptanalysis - Breaking encrypted code
@@ -95,13 +96,13 @@ Steganography
 
 Certificates and Trusts 
 * Solves Problem in the key exchange(asymmetric key), the person who he says he is and the key is from him
-* Digital Signature 
+* Digital Signature - is just basically hash
   - Electronic verification of the sender, Authenticate, Non-Repudiation, Integrity
   - A host hashes a webpage/data/whatever that a client is on, and then encrypts the hash with his own private key 
   - The client then receive both the data and the hash, then encrypt the hash with the public key, if it can't decrypt the hash, then it is not from the intended person
   - If hash is the same, then can confirm integrity of the data by hashing the decrypted data with the same hash algorithm
   - https://www.youtube.com/watch?v=TmA2QWSLSPg
-* Digital Certificate - How public keys are sent, a certificate will contain the 1) public key, 2)public key's owner's certificate, 3) a third party that they both trust digital signature. 
+* Digital Certificate - How public keys are sent given out by authroity, a certificate will contain the 1) public key, 2)public key's owner's certificate, 3) a third party that they both trust digital signature. 
 * Unsigned certificate - No third party vouching for the certificate
 * PKI(Public Key Infrastructure) - Certificate Authority(Big companies like VeriSign), Intermediate Authority (takes load off certificate authority) 
 
@@ -122,6 +123,19 @@ Cryptographic Attacks
 * Salt - add value to the text password before hashing it
 * Key stretching - makes a key go through several process such as multiple hashes to make it harder for people to crack the key 
 
+
+**REVIEW**
+A good algorithm is always public information, allowing anyone to find out how the algorithm works on the public domain. The key is only available when provided in a data exchange and is considered public, but the key is provided in relationship to the data. In a key pair, only the shared key is public, the private key is not shared and is not public.
+
+The key term here is cryptographic method. Data confidentiality can be provided using symmetric or asymmetric cryptography. Hashing, key exchange, blocking, and streaming are all processes that are done to support the two cryptographic methods.
+
+Which symmetric block encryption has a variable key size between 32-448 bits?
+Blowfish is correct. DES has 56-bit keys, Triple DES has 168-bit keys, and AES has key sizes of 128, 192, or 256-bits.
+
+In Diffie-Hellman, the key is generated as part of the two-party communication, generating a session key that’s shared by the two parties. The security resides in a mathematical computation that is generated on each side by a secret number, each party using the secret number to mathematically and separately derive the same session key. Therefore, the session key is never saved or transmitted. Because it doesn’t use certificates or generated key pairs, Diffie-Hellman is considered very low overhead, and faster, compared to other asymmetric encryptions.
+
+
+  **MUST REVIEW THE ACROYNYMS**
 
 
 
