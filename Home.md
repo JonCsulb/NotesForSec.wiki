@@ -190,6 +190,15 @@ Third Party Agreements
   - Define terms of the agreement 
   - Termination or reauthorization 
 
+*** FIRST REVIEW ***
+A self-directed security plan that includes administrative, physical, and technical controls is referred to as defense in depth. Vendor diversity, IT governance, and AAA are all forms of controls used in a defense in depth plan, but by themselves don’t represent the defense in depth concept. Any of the controls should be used in a good security plan.
+
+Governance is correct. Governance is an overarching set of conduct rules that includes laws and regulations, best practices, and common sense.
+
+A privacy threshold assessment (PTA) is a process that a company uses to analyze how personal information is protected within an IT system. This process reviews how the information is collected, manipulated, transferred, or transmitted. This is not only related to HIPPA information, although HIPPA governance will be involved for any medical information requiring compliance with those regulations. It is not used directly to determine how to mitigate loss, although it is likely that some of the outcomes of this analysis would be considered in a loss prevention assessment.
+
+
+
 
 
 
