@@ -1,5 +1,7 @@
 Risk Management
 * CIA - Confidentiality, Integrity, Availability
+* Confidentiality - Prevents unauthorized disclosure of data 
+
 * Non-Repudiation - User cant deny that they did a certain action
 * OSINT - Open Source Intelligence
 * Threat Actors 
